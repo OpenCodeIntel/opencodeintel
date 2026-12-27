@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://opencodeintel.com"><strong>Try it Free</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#quick-start">Self-Host</a>
+  <a href="#quick-start"><strong>Self-Host</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="./docs">Docs</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -100,12 +98,6 @@ The headline result is 94% average Hit@1 across 14 open-source codebases (665 qu
 ---
 
 ## Quick Start
-
-### Hosted (Fastest)
-
-Go to [opencodeintel.com](https://opencodeintel.com), connect your GitHub, and start searching in under a minute.
-
-### Self-Hosted
 
 ```bash
 git clone https://github.com/OpenCodeIntel/opencodeintel.git
@@ -236,7 +228,5 @@ Want to contribute code? See [CONTRIBUTING.md](./CONTRIBUTING.md)
 ---
 
 <p align="center">
-  <a href="https://opencodeintel.com">Website</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/OpenCodeIntel/opencodeintel">GitHub</a>
 </p>
